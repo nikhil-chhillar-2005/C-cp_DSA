@@ -29,9 +29,6 @@ int main(){
     result = solution.getFloorAndCeil(nums, x);
     cout << "Floor: " << result[0] << ", Ceil: " << result[1] << endl;
 
-    x = 20;
-    result = solution.getFloorAndCeil(nums, x);
-    cout << "Floor: " << result[0] << ", Ceil: " << result[1] << endl;
 
 
     return 0;
