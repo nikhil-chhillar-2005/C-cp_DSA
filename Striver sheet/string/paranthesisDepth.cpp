@@ -18,7 +18,7 @@ public:
 };
 int main() {
     Solution s;
-    string input = "(1+(2*3)+(()))+1";
+    string input = "(1+(2*3)+((4)/8))+1";
     cout << s.maxDepth(input) << endl; // Output: 3
     return 0;
 }
